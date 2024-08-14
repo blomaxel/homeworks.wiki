@@ -1,7 +1,7 @@
 ```
 Author: blomaxel
-Branch: test_branch
-Commit: fc04dfb48d84a260765141dc1ea4f74fd5a15724
+Branch: hw2
+Commit: 6abe4c20108d8edf944e70dd5a0efdc503d9c09d
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
